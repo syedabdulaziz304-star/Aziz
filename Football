@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aziz Sports Hub</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #f9f9f9; }
+    header { background: #111; color: #fff; padding: 20px; text-align: center; }
+    header h1 { margin: 0; font-size: 2.5rem; }
+    header p { margin: 5px 0; font-size: 1.2rem; }
+    nav { background: #222; display: flex; justify-content: center; }
+    nav a { color: #fff; padding: 14px 20px; text-decoration: none; display: block; }
+    nav a:hover { background: #444; }
+    section { padding: 40px 20px; max-width: 1000px; margin: auto; }
+    h2 { text-align: center; margin-bottom: 20px; }
+    .videos iframe { width: 100%; max-width: 400px; height: 225px; margin: 10px; }
+    .gallery img { width: 100%; max-width: 250px; margin: 10px; border-radius: 8px; }
+    .gallery { display: flex; flex-wrap: wrap; justify-content: center; }
+    footer { background: #111; color: #fff; text-align: center; padding: 15px; margin-top: 20px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Aziz Sports Hub</h1>
+    <p>Helping young athletes grow stronger, smarter, and better ⚡</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#videos">Videos</a>
+    <a href="#blog">Blog</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>Hi! I'm Aziz, a 13-year-old passionate about sports. I love football, fitness, and helping others improve their game. My goal is to share drills, workouts, and motivation with other young athletes!</p>
+  </section>
+
+  <section id="videos" class="videos">
+    <h2>My Videos</h2>
+    <div style="display:flex;flex-wrap:wrap;justify-content:center;">
+      <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" frameborder="0" allowfullscreen></iframe>
+      <iframe src="https://www.youtube.com/embed/3fumBcKC6RE" frameborder="0" allowfullscreen></iframe>
+    </div>
+  </section>
+
+  <section id="blog">
+    <h2>Blog</h2>
+    <p><strong>5 Easy Football Drills for Beginners</strong> – Start with juggling, dribbling cones, short passes, wall kicks, and sprint practice!</p>
+    <p><strong>My Journey in Sports</strong> – I started playing at age 7, and now I train almost daily to get better at football.</p>
+  </section>
+
+  <section id="gallery" class="gallery">
+    <h2>Gallery</h2>
+    <img src="https://via.placeholder.com/250x150.png?text=Football+Action" alt="Football action">
+    <img src="https://via.placeholder.com/250x150.png?text=Team+Photo" alt="Team photo">
+    <img src="https://via.placeholder.com/250x150.png?text=Training+Drill" alt="Training">
+  </section>
+
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <p>Email: <a href="mailto:yourname@email.com">yourname@email.com</a></p>
+    <p>Follow me on Instagram: <a href="https://instagram.com/" target="_blank">@yourhandle</a></p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Aziz Sports Hub | Built with ❤️</p>
+  </footer>
+</body>
+</html>
+
